@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Mithal%20P%20Shetty&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%C2%B7%20Backend%20%C2%B7%20Applied%20AI&descSize=18&descAlignY=60" width="100%" alt="Mithal P Shetty, Software Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Mithal%20P%20Shetty&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20%C2%B7%20Backend%20%C2%B7%20Applied%20AI&descSize=18&descAlignY=60" width="100%" alt="Mithal P Shetty, Aspiring Software Developer" />
  
 **Building reliable software, solving engineering problems, and exploring intelligent systems.**
  
